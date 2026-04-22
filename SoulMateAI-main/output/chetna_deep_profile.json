@@ -1,0 +1,212 @@
+{
+  "name": "Chetna",
+  "gender": "Female",
+  "depth": "Personality",
+  "chat": [
+    {
+      "question": "When you strongly believe you're right, how open are you to backing down for peace?",
+      "answer": "no i do not back down "
+    },
+    {
+      "question": "Do you see compromise as strength or weakness in a relationship?",
+      "answer": "weakness"
+    },
+    {
+      "question": "Have you ever felt adjusting to a partner's needs took away part of your identity?",
+      "answer": "yes"
+    },
+    {
+      "question": "Do you often crave deeper emotional or intellectual connection than most offer?",
+      "answer": "yes"
+    },
+    {
+      "question": "Have you felt something important was missing in a good relationship?",
+      "answer": "no "
+    },
+    {
+      "question": "Are your expectations in a life partner hard for others to meet?",
+      "answer": "yes"
+    },
+    {
+      "question": "In conflicts, do you prefer silence or verbal expression?",
+      "answer": "silence "
+    },
+    {
+      "question": "Do you expect your partner to sense when something is wrong without you saying it?",
+      "answer": "no "
+    },
+    {
+      "question": "Is it hard for you to talk about your feelings without sounding critical?",
+      "answer": "yes"
+    },
+    {
+      "question": "Do small things often irritate you more than they should?",
+      "answer": "yes"
+    },
+    {
+      "question": "How well do you stay calm when people let you down?",
+      "answer": "i do not stay calm "
+    },
+    {
+      "question": "Do you find it easier to express emotions through anger?",
+      "answer": "yes"
+    },
+    {
+      "question": "Do you usually prefer leading in important matters?",
+      "answer": "yes "
+    },
+    {
+      "question": "Is it hard to accept ideas that challenge your approach?",
+      "answer": "yes"
+    },
+    {
+      "question": "Does it make you uncomfortable when your partner outshines you?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do you consult family before making major decisions with your partner?",
+      "answer": "yes "
+    },
+    {
+      "question": "Should family opinions carry equal weight in marriage?",
+      "answer": "yes "
+    },
+    {
+      "question": "Does your parents' approval matter more than your partner's comfort?",
+      "answer": "yes "
+    },
+    {
+      "question": "If emotionally unfulfilled, would you look outside your relationship for comfort?",
+      "answer": "no "
+    },
+    {
+      "question": "Do you believe one can love multiple people at once?",
+      "answer": "yes "
+    },
+    {
+      "question": "Is sexual dissatisfaction a valid reason to seek another partner?",
+      "answer": "yes"
+    },
+    {
+      "question": "Would it bother you if your partner earned significantly more or was more successful?",
+      "answer": "yes "
+    },
+    {
+      "question": "Can two ambitious careers coexist peacefully in marriage?",
+      "answer": "yes "
+    },
+    {
+      "question": "Should one partner adjust their career for the relationship's sake?",
+      "answer": "yes "
+    },
+    {
+      "question": "Is it easy for you to discuss your sexual preferences openly?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do you believe sexual compatibility happens naturally, not through discussion?",
+      "answer": "yes "
+    },
+    {
+      "question": "Are you uncomfortable with someone more sexually expressive than you?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do highly educated partners tend to be too argumentative?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do you believe traditional gender roles are important in marriage?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do assertive partners intimidate you in a relationship?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do you think financial independence means you never need to stay in an unfulfilling relationship?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do joint finances cause more problems than benefits in relationships?",
+      "answer": "yes they cause "
+    },
+    {
+      "question": "Would you prefer keeping finances separate even in marriage?",
+      "answer": "yes "
+    },
+    {
+      "question": "In tough times, do you cope alone or lean on others?",
+      "answer": "cope alone"
+    },
+    {
+      "question": "Is emotional resilience more important than emotional support?",
+      "answer": "emotional support more important "
+    },
+    {
+      "question": "Have you ever had a strong emotional support system?",
+      "answer": "yes "
+    },
+    {
+      "question": "Is having children central to your idea of marriage?",
+      "answer": "yes"
+    },
+    {
+      "question": "Would you feel incomplete without parenting experience?",
+      "answer": "yes"
+    },
+    {
+      "question": "Could you stay in a long-term childless marriage?",
+      "answer": "yes "
+    },
+    {
+      "question": "Have you rushed into relationships based on strong feelings?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do you believe love is enough to make marriage work even without much history?",
+      "answer": "yes "
+    },
+    {
+      "question": "Have you made life decisions quickly and regretted them later?",
+      "answer": "yes "
+    },
+    {
+      "question": "When angry, have you done things you later regretted deeply?",
+      "answer": "no "
+    },
+    {
+      "question": "Have you been told you can be emotionally manipulative?",
+      "answer": "no"
+    },
+    {
+      "question": "Has a partner ever left because they couldn't handle you emotionally?",
+      "answer": "yes "
+    },
+    {
+      "question": "Should people stay in tough relationships just to avoid divorce?",
+      "answer": "yes "
+    },
+    {
+      "question": "Would you walk away early if a relationship felt wrong?",
+      "answer": "yes "
+    },
+    {
+      "question": "Is your peace more important than commitment itself?",
+      "answer": "yes "
+    },
+    {
+      "question": "Is personal growth more important than adjusting for a partner?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do you need lots of alone time, even in committed relationships?",
+      "answer": "yes "
+    },
+    {
+      "question": "Do you see relationships as part of life or the center of it?",
+      "answer": "part od life"
+    }
+  ],
+  "summary": " This user exhibits a complex set of relationship tendencies. Emotionally, they seem to crave deeper connections but struggle with expressing feelings without sounding critical. They value emotional support and have had a strong emotional support system in the past. However, they may become emotionally manipulative, which could be a red flag in relationships.\n\nCommunication-wise, they prefer silence in conflicts and do not often discuss their feelings or expectations openly. They also find it challenging to accept ideas that contradict their approach, which might lead to conflicts with assertive partners or those who have differing opinions.\n\nIn terms of compromise, they view it as a weakness, indicating a tendency to prioritize their own beliefs over finding common ground in relationships. This could potentially create issues when faced with disagreements.\n\nThey may struggle with adjusting to a partner's needs, fearing that this could take away part of their identity. They also find it uncomfortable when their partner outshines them or earns significantly more than they do.\n\nOn the positive side, they value financial independence and believe in making their own decisions, even in marriage. They are open to discussing sexual preferences but may feel uncomfortable with a sexually expressive partner.\n\nFamily opinions seem to carry significant weight for this user, possibly indicating a strong bond with their family or traditional values. They believe in traditional gender roles and think one can love multiple people at once. However, they might find it hard to stay in an unfulfilling relationship due to their financial independence.\n\nIn terms of compatibility, potential partners should be aware of the user's communication style, openness to compromise, and emotional depth. They should also share similar values regarding family, gender roles, and financial independence. However, the user may require a partner who is understanding, patient, and able to navigate conflicts effectively due to their tendency to prefer silence and struggle with expressing feelings."
+}

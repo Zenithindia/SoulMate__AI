@@ -1,0 +1,8 @@
+streamlit
+torch
+sentence-transformers
+numpy
+tensorflow==2.10.0
+pillow
+langchain
+langchain-ollama

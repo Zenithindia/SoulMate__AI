@@ -1,0 +1,217 @@
+{
+  "name": "monalisa",
+  "gender": "Female",
+  "chat": [
+    {
+      "level": "Level 1",
+      "question": "What is your full name?",
+      "answer": "monalisa josh"
+    },
+    {
+      "level": "Level 1",
+      "question": "What city do you currently live in?",
+      "answer": "chennai"
+    },
+    {
+      "level": "Level 1",
+      "question": "Where were you born?",
+      "answer": "chennai"
+    },
+    {
+      "level": "Level 1",
+      "question": "What is your date of birth (DOB)?",
+      "answer": "12 march 1997"
+    },
+    {
+      "level": "Level 1",
+      "question": "What is your favorite hobby or pastime?",
+      "answer": "drawing"
+    },
+    {
+      "level": "Level 1",
+      "question": "How do you usually spend your weekends?",
+      "answer": "with family"
+    },
+    {
+      "level": "Level 2",
+      "question": "What role does family play in your life?",
+      "answer": "foundation"
+    },
+    {
+      "level": "Level 2",
+      "question": "What motivates you most in life?",
+      "answer": "my family"
+    },
+    {
+      "level": "Level 2",
+      "question": "What is your love language?",
+      "answer": "surprice and gifts"
+    },
+    {
+      "level": "Level 2",
+      "question": "How do you handle stress or difficult situations?",
+      "answer": "go with flow"
+    },
+    {
+      "level": "Level 2",
+      "question": "What qualities do you value most in a friend?",
+      "answer": "supportive,helping"
+    },
+    {
+      "level": "Level 2",
+      "question": "How do you express your emotions?",
+      "answer": "some times with actions or words"
+    },
+    {
+      "level": "Level 3",
+      "question": "How do you find meaning in difficult experiences?",
+      "answer": "handling the situation"
+    },
+    {
+      "level": "Level 3",
+      "question": "How do you deal with failure?",
+      "answer": "learn from the failure"
+    },
+    {
+      "level": "Level 3",
+      "question": "What does success mean on a deeper level?",
+      "answer": "need of life"
+    },
+    {
+      "level": "Level 3",
+      "question": "What do you believe is your life's purpose?",
+      "answer": "successs"
+    },
+    {
+      "level": "Level 3",
+      "question": "How do you define your personal identity?",
+      "answer": "clam and joyfull person"
+    },
+    {
+      "level": "Level 3",
+      "question": "What does happiness mean to you?",
+      "answer": "family"
+    },
+    {
+      "level": "Level 4",
+      "question": "What kind of family do you want to build?",
+      "answer": "supportive family"
+    },
+    {
+      "level": "Level 4",
+      "question": "Are you comfortable in joint or nuclear families?",
+      "answer": "joint"
+    },
+    {
+      "level": "Level 4",
+      "question": "Which of these best describes where you grew up?",
+      "answer": "nuclear family"
+    },
+    {
+      "level": "Level 4",
+      "question": "What languages do you speak comfortably at home?",
+      "answer": "konkani,kannada,hindi"
+    },
+    {
+      "level": "Level 4",
+      "question": "What religion were you raised in?",
+      "answer": "christain"
+    },
+    {
+      "level": "Level 4",
+      "question": "Which cultural identity do you resonate with most?",
+      "answer": "indian"
+    },
+    {
+      "level": "Level 5",
+      "question": "What does romance mean to you?",
+      "answer": "supportive to partner"
+    },
+    {
+      "level": "Level 5",
+      "question": "Would you consider therapy for relationship intimacy issues?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 5",
+      "question": "How important is physical intimacy in a relationship?",
+      "answer": "no soo"
+    },
+    {
+      "level": "Level 5",
+      "question": "Are you comfortable discussing sexual preferences?",
+      "answer": "yes"
+    },
+    {
+      "level": "Level 5",
+      "question": "Would you be open to premarital sex?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 5",
+      "question": "Do you believe in monogamy or open relationships?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 6",
+      "question": "Are you career-oriented or family-first?",
+      "answer": "family-first"
+    },
+    {
+      "level": "Level 6",
+      "question": "How involved should families be in marriage decisions?",
+      "answer": "they are final decision maker"
+    },
+    {
+      "level": "Level 6",
+      "question": "Would you relocate for your partner\u2019s career?",
+      "answer": "yes"
+    },
+    {
+      "level": "Level 6",
+      "question": "Would you adjust your career for the relationship\u2019s sake?",
+      "answer": "yes"
+    },
+    {
+      "level": "Level 6",
+      "question": "How important is financial independence to you?",
+      "answer": "so much"
+    },
+    {
+      "level": "Level 6",
+      "question": "Do you believe in shared or separate finances in marriage?",
+      "answer": "shared"
+    },
+    {
+      "level": "Level 7",
+      "question": "I see compromise as a sign of weakness in relationships.",
+      "answer": "no"
+    },
+    {
+      "level": "Level 7",
+      "question": "I often crave emotional or intellectual depth more than others offer.",
+      "answer": "yes"
+    },
+    {
+      "level": "Level 7",
+      "question": "I find it hard to talk about my feelings without sounding critical.",
+      "answer": "yes"
+    },
+    {
+      "level": "Level 7",
+      "question": "I feel I express emotions better through anger than through words.",
+      "answer": "no"
+    },
+    {
+      "level": "Level 7",
+      "question": "I usually prefer taking the lead in important matters.",
+      "answer": "no"
+    },
+    {
+      "level": "Level 7",
+      "question": "I regularly consult family before making important decisions with my partner.",
+      "answer": "yes"
+    }
+  ],
+  "summary": "## Analysis of User Responses\n\n**1. Emotional Profile:**\n\n* The responses suggest a high level of emotional awareness and self-reflection.\n* Users are thoughtful and introspective, indicating a strong desire for self-understanding.\n\n**2. Attachment Style:**\n\n* The responses indicate a secure attachment style.\n* Users prioritize emotional closeness and stability in relationships.\n\n**3. Communication Style:**\n\n* The responses suggest a clear and articulate communication style.\n* Users are open to expressing their thoughts and feelings, while also valuing understanding and empathy from their partner.\n\n**4. Compatibility Strengths:**\n\n* The responses highlight strong compatibility in areas such as emotional support, empathy, communication, and problem-solving.\n* Users value mutual respect, understanding, and shared goals.\n\n**5. Potential Red Flags:**\n\n* The responses suggest potential red flags in areas such as controlling tendencies, lack of emotional vulnerability, and difficulty expressing anger.\n* These issues may require attention and open communication.\n\n**6. Overall Relationship Readiness:**\n\n* The responses indicate a high level of relationship readiness.\n* Users prioritize emotional intimacy, communication, and understanding, suggesting a strong foundation for a fulfilling relationship.\n\n**Additional Insights:**\n\n* The user's responses suggest a deep appreciation for family and personal growth.\n* They prioritize emotional well-being and find it important to express their feelings.\n* They are open to compromise and finding solutions that work for both partners.\n* They value clear communication and transparency in relationships."
+}

@@ -1,0 +1,202 @@
+{
+  "name": "devid",
+  "gender": "Male",
+  "responses": [
+    {
+      "level": "Level 1",
+      "question": "What is your full name?",
+      "answer": "devid shrama"
+    },
+    {
+      "level": "Level 1",
+      "question": "What city do you currently live in?",
+      "answer": "delhi"
+    },
+    {
+      "level": "Level 1",
+      "question": "Where were you born?",
+      "answer": "delhi"
+    },
+    {
+      "level": "Level 1",
+      "question": "What is your date of birth (DOB)?",
+      "answer": "24 april 1992"
+    },
+    {
+      "level": "Level 1",
+      "question": "What is your favorite hobby or pastime?",
+      "answer": "photograpy"
+    },
+    {
+      "level": "Level 1",
+      "question": "How do you usually spend your weekends?",
+      "answer": "with family and friend"
+    },
+    {
+      "level": "Level 1",
+      "question": "Are you more of an introvert or extrovert?",
+      "answer": "extrovert"
+    },
+    {
+      "level": "Level 1",
+      "question": "Do you prefer spending time indoors or outdoors?",
+      "answer": "outdoor"
+    },
+    {
+      "level": "Level 1",
+      "question": "Do you enjoy reading books? If yes, what genre?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 1",
+      "question": "Do you like to travel? What's your favorite destination?",
+      "answer": "yes,thailand"
+    },
+    {
+      "level": "Level 1",
+      "question": "Are you a morning person or a night owl?",
+      "answer": "morning person"
+    },
+    {
+      "level": "Level 1",
+      "question": "Do you enjoy sports or physical activities?",
+      "answer": "yes"
+    },
+    {
+      "level": "Level 1",
+      "question": "Do you enjoy social gatherings or prefer small groups?",
+      "answer": "social gathering"
+    },
+    {
+      "level": "Level 1",
+      "question": "Do you prefer coffee or tea?",
+      "answer": "tea"
+    },
+    {
+      "level": "Level 1",
+      "question": "Are you more spontaneous or do you like to plan things?",
+      "answer": "spontaneous"
+    },
+    {
+      "level": "Level 2",
+      "question": "What motivates you most in life?",
+      "answer": "goal"
+    },
+    {
+      "level": "Level 2",
+      "question": "How do you handle stress or difficult situations?",
+      "answer": "try to igore them"
+    },
+    {
+      "level": "Level 2",
+      "question": "What qualities do you value most in a friend?",
+      "answer": "trust,supportive,mutual understanding"
+    },
+    {
+      "level": "Level 2",
+      "question": "How do you express your emotions?",
+      "answer": "through actions"
+    },
+    {
+      "level": "Level 2",
+      "question": "What role does family play in your life?",
+      "answer": "important"
+    },
+    {
+      "level": "Level 2",
+      "question": "What are your core values?",
+      "answer": "honesty,hardworking"
+    },
+    {
+      "level": "Level 3",
+      "question": "What do you believe is your life's purpose?",
+      "answer": "goal"
+    },
+    {
+      "level": "Level 3",
+      "question": "How do you define your personal identity?",
+      "answer": "joyfull"
+    },
+    {
+      "level": "Level 3",
+      "question": "What are your deepest beliefs?",
+      "answer": "honest,hardworking,self respect"
+    },
+    {
+      "level": "Level 3",
+      "question": "What fears or insecurities do you struggle with?",
+      "answer": "disappointing the loved ones"
+    },
+    {
+      "level": "Level 3",
+      "question": "How do you find meaning in difficult experiences?",
+      "answer": "learning from them"
+    },
+    {
+      "level": "Level 3",
+      "question": "What does happiness mean to you?",
+      "answer": "success"
+    },
+    {
+      "level": "Level 4",
+      "question": "Which of these best describes where you grew up?",
+      "answer": "social identity"
+    },
+    {
+      "level": "Level 4",
+      "question": "What languages do you speak comfortably at home?",
+      "answer": "hindi,konkani"
+    },
+    {
+      "level": "Level 4",
+      "question": "What religion were you raised in?",
+      "answer": "Christian"
+    },
+    {
+      "level": "Level 4",
+      "question": "Which cultural identity do you resonate with most?",
+      "answer": "Christian"
+    },
+    {
+      "level": "Level 4",
+      "question": "What is your food preference (Veg/Non-Veg/etc.)?",
+      "answer": "both"
+    },
+    {
+      "level": "Level 4",
+      "question": "Do you drink or smoke?",
+      "answer": "yes"
+    },
+    {
+      "level": "Level 5",
+      "question": "What does romance mean to you?",
+      "answer": "understanding and mutual respect"
+    },
+    {
+      "level": "Level 5",
+      "question": "How important is physical intimacy in a relationship?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 5",
+      "question": "Are you comfortable discussing sexual preferences?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 5",
+      "question": "Would you be open to premarital sex?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 5",
+      "question": "Do you believe in monogamy or open relationships?",
+      "answer": "no"
+    },
+    {
+      "level": "Level 5",
+      "question": "Are you more conservative or expressive sexually?",
+      "answer": "conservative"
+    }
+  ],
+  "summary": "Summary generation failed: llama runner process has terminated: error loading model: unable to allocate CPU buffer (status code: 500)"
+}

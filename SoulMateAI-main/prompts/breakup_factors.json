@@ -1,0 +1,138 @@
+{
+  "Unwillingness to Compromise": {
+    "root": "Rigid attitudes, low empathy",
+    "questions": [
+      "When you strongly believe you're right, how open are you to backing down for peace?",
+      "Do you see compromise as strength or weakness in a relationship?",
+      "Have you ever felt adjusting to a partner's needs took away part of your identity?"
+    ]
+  },
+  "Lack of Satisfaction with Each Other": {
+    "root": "Emotional disconnect, unmet needs",
+    "questions": [
+      "Do you often crave deeper emotional or intellectual connection than most offer?",
+      "Have you felt something important was missing in a good relationship?",
+      "Are your expectations in a life partner hard for others to meet?"
+    ]
+  },
+  "Poor Communication": {
+    "root": "Expression gaps, misunderstanding",
+    "questions": [
+      "In conflicts, do you prefer silence or verbal expression?",
+      "Do you expect your partner to sense when something is wrong without you saying it?",
+      "Is it hard for you to talk about your feelings without sounding critical?"
+    ]
+  },
+  "Quarrelsome Disposition": {
+    "root": "Irritability, low tolerance",
+    "questions": [
+      "Do small things often irritate you more than they should?",
+      "How well do you stay calm when people let you down?",
+      "Do you find it easier to express emotions through anger?"
+    ]
+  },
+  "Ego Clashes": {
+    "root": "Power struggles",
+    "questions": [
+      "Do you usually prefer leading in important matters?",
+      "Is it hard to accept ideas that challenge your approach?",
+      "Does it make you uncomfortable when your partner outshines you?"
+    ]
+  },
+  "Third-Party Interference": {
+    "root": "Weak boundaries",
+    "questions": [
+      "Do you consult family before making major decisions with your partner?",
+      "Should family opinions carry equal weight in marriage?",
+      "Does your parents' approval matter more than your partner's comfort?"
+    ]
+  },
+  "Extra-Marital Affairs": {
+    "root": "Lack of emotional or sexual fulfillment",
+    "questions": [
+      "If emotionally unfulfilled, would you look outside your relationship for comfort?",
+      "Do you believe one can love multiple people at once?",
+      "Is sexual dissatisfaction a valid reason to seek another partner?"
+    ]
+  },
+  "Professional Rivalry": {
+    "root": "Insecurity, gender norms",
+    "questions": [
+      "Would it bother you if your partner earned significantly more or was more successful?",
+      "Can two ambitious careers coexist peacefully in marriage?",
+      "Should one partner adjust their career for the relationship's sake?"
+    ]
+  },
+  "Dissatisfying Sex Life": {
+    "root": "Mismatch in libido, conservatism",
+    "questions": [
+      "Is it easy for you to discuss your sexual preferences openly?",
+      "Do you believe sexual compatibility happens naturally, not through discussion?",
+      "Are you uncomfortable with someone more sexually expressive than you?"
+    ]
+  },
+  "Education (esp. of Women)": {
+    "root": "Power imbalance, intolerance to equality",
+    "questions": [
+      "Do highly educated partners tend to be too argumentative?",
+      "Do you believe traditional gender roles are important in marriage?",
+      "Do assertive partners intimidate you in a relationship?"
+    ]
+  },
+  "Economic Independence": {
+    "root": "Relationship no longer a financial necessity",
+    "questions": [
+      "Do you think financial independence means you never need to stay in an unfulfilling relationship?",
+      "Do joint finances cause more problems than benefits in relationships?",
+      "Would you prefer keeping finances separate even in marriage?"
+    ]
+  },
+  "Urban/Nuclear Family Stress": {
+    "root": "Less cushioning, emotional burnout",
+    "questions": [
+      "In tough times, do you cope alone or lean on others?",
+      "Is emotional resilience more important than emotional support?",
+      "Have you ever had a strong emotional support system?"
+    ]
+  },
+  "Childlessness": {
+    "root": "Expectations about parenting",
+    "questions": [
+      "Is having children central to your idea of marriage?",
+      "Would you feel incomplete without parenting experience?",
+      "Could you stay in a long-term childless marriage?"
+    ]
+  },
+  "Early Marital Strain": {
+    "root": "Immaturity, lack of readiness",
+    "questions": [
+      "Have you rushed into relationships based on strong feelings?",
+      "Do you believe love is enough to make marriage work even without much history?",
+      "Have you made life decisions quickly and regretted them later?"
+    ]
+  },
+  "Legal Grounds (Cruelty, Adultery, etc.)": {
+    "root": "Emotional instability, toxic behaviors",
+    "questions": [
+      "When angry, have you done things you later regretted deeply?",
+      "Have you been told you can be emotionally manipulative?",
+      "Has a partner ever left because they couldn't handle you emotionally?"
+    ]
+  },
+  "Changing Social Attitudes": {
+    "root": "Lack of stigma, impulsive decisions",
+    "questions": [
+      "Should people stay in tough relationships just to avoid divorce?",
+      "Would you walk away early if a relationship felt wrong?",
+      "Is your peace more important than commitment itself?"
+    ]
+  },
+  "Modern Individualism": {
+    "root": "Self-prioritization",
+    "questions": [
+      "Is personal growth more important than adjusting for a partner?",
+      "Do you need lots of alone time, even in committed relationships?",
+      "Do you see relationships as part of life or the center of it?"
+    ]
+  }
+}

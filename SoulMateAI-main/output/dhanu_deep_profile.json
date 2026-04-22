@@ -1,0 +1,67 @@
+{
+  "name": "dhanu",
+  "gender": "Male",
+  "chat": [
+    {
+      "question": "What is your full name?",
+      "answer": "dhanu achar"
+    },
+    {
+      "question": "What city do you currently live in?",
+      "answer": "bengalore"
+    },
+    {
+      "question": "Where were you born?",
+      "answer": "bengalore"
+    },
+    {
+      "question": "What is your date of birth (DOB)?",
+      "answer": "14 august 1999"
+    },
+    {
+      "question": "What is your favorite hobby or pastime?",
+      "answer": "painting"
+    },
+    {
+      "question": "How do you usually spend your weekends?",
+      "answer": "playing games"
+    },
+    {
+      "question": "Are you more of an introvert or extrovert?",
+      "answer": "extrovert"
+    },
+    {
+      "question": "Do you prefer spending time indoors or outdoors?",
+      "answer": "outdoors"
+    },
+    {
+      "question": "Do you enjoy reading books? If yes, what genre?",
+      "answer": "yes,suspense"
+    },
+    {
+      "question": "Do you like to travel? What's your favorite destination?",
+      "answer": "yes,jaipur"
+    },
+    {
+      "question": "Are you a morning person or a night owl?",
+      "answer": "night owl"
+    },
+    {
+      "question": "Do you enjoy sports or physical activities?",
+      "answer": "yes"
+    },
+    {
+      "question": "Do you enjoy social gatherings or prefer small groups?",
+      "answer": "social gatherings"
+    },
+    {
+      "question": "Do you prefer coffee or tea?",
+      "answer": "coffee"
+    },
+    {
+      "question": "Are you more spontaneous or do you like to plan things?",
+      "answer": "spontaneous"
+    }
+  ],
+  "summary": "Summary generation skipped due to system limitations. Core profile data has been saved successfully."
+}
