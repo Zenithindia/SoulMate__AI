@@ -1,5 +1,26 @@
-soulmate_env/
+# Python
 __pycache__/
 *.pyc
+soulmate_env/
+venv/
+.venv/
+.pytest_cache/
+
+# App data (never commit user data or local DBs)
+*.db
+soulmate.db
+uploads/
+backend/uploads/
+output/
+
+# Node / frontend
 node_modules/
+build/
+soulmate-frontend/build/
+
+# Env & secrets
 .env
+
+# OS
+.DS_Store
+Thumbs.db
